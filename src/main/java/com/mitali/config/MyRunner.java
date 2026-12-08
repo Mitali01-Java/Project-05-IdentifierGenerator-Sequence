@@ -1,0 +1,28 @@
+package com.mitali.config;
+
+import com.mitali.entity.StudentSequence;
+import com.mitali.service.StudentSequenceService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
+import org.springframework.stereotype.Component;
+
+@Component
+public class MyRunner implements ApplicationRunner {
+
+    @Autowired
+    private StudentSequenceService studentSequenceService;
+
+    private static void printStudent(StudentSequence studentSequence) {
+        System.out.println("Rno : " +studentSequence.getSname());
+        System.out.println("Name : " + e.getName());
+        System.out.println("Gender : " + e.getGender());
+        System.out.println("percent : " +  e.getPercentage());
+        System.out.println("--".repeat(25));
+    }
+
+    @Override
+    public void run(ApplicationArguments args) throws Exception {
+
+    }
+}
