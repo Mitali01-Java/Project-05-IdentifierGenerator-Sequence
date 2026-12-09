@@ -14,15 +14,21 @@ public class MyRunner implements ApplicationRunner {
     private StudentSequenceService studentSequenceService;
 
     private static void printStudent(StudentSequence studentSequence) {
-        System.out.println("Rno : " +studentSequence.getSname());
-        System.out.println("Name : " + e.getName());
-        System.out.println("Gender : " + e.getGender());
-        System.out.println("percent : " +  e.getPercentage());
+        System.out.println("Studentid : " + studentSequence.getSid());
+        System.out.println("Name : " +studentSequence.getSname());
+        System.out.println("Age : " + studentSequence.getAge());
+
         System.out.println("--".repeat(25));
     }
 
     @Override
     public void run(ApplicationArguments args) throws Exception {
+
+        StudentSequence studentSequence = new StudentSequence();
+        studentSequence.setSname("BB");
+        studentSequence.setAge(25);
+        studentSequenceService.SaveStudent(studentSequence);
+        printStudent(studentSequence);
 
     }
 }
