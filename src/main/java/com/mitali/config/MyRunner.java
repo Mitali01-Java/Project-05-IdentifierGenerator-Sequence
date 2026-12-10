@@ -29,6 +29,7 @@ public class MyRunner implements ApplicationRunner {
         studentSequence.setAge(26);
         studentSequenceService.SaveStudent(studentSequence);
         printStudent(studentSequence);
+        //
 
     }
 }
